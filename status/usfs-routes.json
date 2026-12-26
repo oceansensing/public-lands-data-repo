@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "usfs-routes",
+ "title": "Forest roads and trails: the Motor Vehicle Use Map's roads and trails and every National Forest System trail (USDA Forest Service)",
+ "fate": "carried",
+ "reason": "not due: checked 119.8 h ago, runs every 720 h",
+ "checked": "2026-12-21T07:54:47Z",
+ "began": null,
+ "updated": "2026-12-21T07:54:47Z",
+ "hour": "2026-12-14T05:12:10Z",
+ "modelRun": null,
+ "source": "USDA Forest Service, Geodata Clearinghouse: Motor Vehicle Use Map roads and trails, and National Forest System trails",
+ "hours": [
+  "2026-12-14T05:12:10Z"
+ ],
+ "files": {
+  "usfs-routes.json": {
+   "bytes": 1311,
+   "sha256": "1938373211ad89513dc93c09998e6546c0f54e762f11413355ae1c7d87ca15a6"
+  }
+ },
+ "trees": {
+  "land/usfs-routes": "17c6d9c93d06"
+ }
+}
