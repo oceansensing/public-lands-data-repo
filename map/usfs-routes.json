@@ -1,0 +1,59 @@
+{
+ "product": "usfs-routes",
+ "header": {
+  "refTime": "2026-12-14T05:12:10Z",
+  "source": "USDA Forest Service, Geodata Clearinghouse: Motor Vehicle Use Map roads and trails, and National Forest System trails"
+ },
+ "index": "land/usfs-routes/index.json",
+ "version": "17c6d9c93d06",
+ "generated": "2026-12-21T07:54:11Z",
+ "sourceKey": {
+  "Trans_MVUM_Road": {
+   "etag": "\"7121089-662090a48b406\"",
+   "lastModified": "Mon, 07 Dec 2026 10:53:47 GMT",
+   "size": 118624393
+  },
+  "Trans_MVUM_Trail": {
+   "etag": "\"1a6d54e-66291151733f9\"",
+   "lastModified": "Mon, 14 Dec 2026 05:12:03 GMT",
+   "size": 27710798
+  },
+  "Trans_Trail_NFS_Publish": {
+   "etag": "\"727a5ed-66291157b9334\"",
+   "lastModified": "Mon, 14 Dec 2026 05:12:10 GMT",
+   "size": 120038893
+  }
+ },
+ "features": {
+  "total": 253534,
+  "drawn": {
+   "Trans_MVUM_Road": 150714,
+   "Trans_MVUM_Trail": 22074,
+   "Trans_Trail_NFS_Publish": 80746
+  },
+  "read": {
+   "Trans_MVUM_Road": 150787,
+   "Trans_MVUM_Trail": 36249,
+   "Trans_Trail_NFS_Publish": 86082
+  }
+ },
+ "tiles": {
+  "count": 94796,
+  "bytes": 268289848,
+  "byZoom": {
+   "8": 377,
+   "9": 947,
+   "10": 2483,
+   "11": 6912,
+   "12": 20695,
+   "13": 63382
+  },
+  "largest": {
+   "bytes": 470318,
+   "tile": "8/41/93"
+  }
+ },
+ "controls": {
+  "medianRoadLongitude": -112.53
+ }
+}
